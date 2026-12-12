@@ -1,0 +1,6 @@
+# MCPP-Python-Assignment
+
+NAME=SUSHA JAIN
+ISN=MT26CS122
+SECTION=F
+F30
